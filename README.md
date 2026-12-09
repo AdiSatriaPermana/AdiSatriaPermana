@@ -8,9 +8,6 @@
   <a href="https://adisatriapermana.my.id">
     <img src="https://img.shields.io/badge/Portfolio-adisatriapermana.my.id-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" />
   </a>
-  <a href="https://bikinpakeai.vercel.app">
-    <img src="https://img.shields.io/badge/Project-Bikin_Pake_AI-0F172A?style=for-the-badge&logo=sparkles&logoColor=FACC15" alt="Bikin Pake AI" />
-  </a>
   <a href="https://github.com/AdiSatriaPermana?tab=repositories">
     <img src="https://img.shields.io/badge/Stack-Fullstack_%26_Mobile-0F172A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="Tech Stack" />
   </a>
