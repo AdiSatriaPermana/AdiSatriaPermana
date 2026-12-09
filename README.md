@@ -1,15 +1,14 @@
 <div align="center">
 
-<a href="[https://adisatriapermana.my.id](https://adisatriapermana.my.id)">
-  <img src="[https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=true&width=750&height=110&lines=PLAYER+1%3A+ADI+SATRIA+PERMANA;FRONTEND+%26+MOBILE+DEVELOPER;INFORMATICS+ENGINEERING+STUDENT](https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=true&width=750&height=110&lines=PLAYER+1%3A+ADI+SATRIA+PERMANA;FRONTEND+%26+MOBILE+DEVELOPER;INFORMATICS+ENGINEERING+STUDENT)" alt="Typing SVG" />
-</a>
+# 👾 PLAYER 1: ADI SATRIA PERMANA
+**Frontend & Mobile Developer • Informatics Engineering Student**
 
 <p align="center">
-  <a href="[https://adisatriapermana.my.id](https://adisatriapermana.my.id)">
-    <img src="[https://img.shields.io/badge/Portfolio-adisatriapermana.my.id-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8](https://img.shields.io/badge/Portfolio-adisatriapermana.my.id-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8)" alt="Portfolio" />
+  <a href="https://adisatriapermana.my.id">
+    <img src="https://img.shields.io/badge/Portfolio-adisatriapermana.my.id-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" />
   </a>
-  <a href="[https://github.com/AdiSatriaPermana?tab=repositories](https://github.com/AdiSatriaPermana?tab=repositories)">
-    <img src="[https://img.shields.io/badge/Stack-Fullstack_%26_Mobile-0F172A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/Stack-Fullstack_%26_Mobile-0F172A?style=for-the-badge&logo=react&logoColor=61DAFB)" alt="Tech Stack" />
+  <a href="https://github.com/AdiSatriaPermana?tab=repositories">
+    <img src="https://img.shields.io/badge/GitHub-AdiSatriaPermana-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>
 
@@ -29,7 +28,7 @@
 
 ---
 
-### 🚀 Featured Quests (Pinned Builds)
+### 🚀 Featured Quests
 
 <table>
   <tr>
@@ -55,7 +54,29 @@
 ### 🛠️ Equipped Arsenal
 
 <div align="center">
-  <img src="[https://skillicons.dev/icons?i=react,ts,nextjs,vite,tailwind,nodejs,express,flutter,kotlin,mysql,postgres,docker,git,figma&perline=7](https://skillicons.dev/icons?i=react,ts,nextjs,vite,tailwind,nodejs,express,flutter,kotlin,mysql,postgres,docker,git,figma&perline=7)" alt="Tech Stack Icons" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="42" height="42" alt="React" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="42" height="42" alt="TypeScript" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" width="42" height="42" alt="Next.js" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" width="42" height="42" alt="Vite" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="42" height="42" alt="Tailwind CSS" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="42" height="42" alt="Node.js" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" width="42" height="42" alt="Flutter" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg" width="42" height="42" alt="Kotlin" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="42" height="42" alt="MySQL" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="42" height="42" alt="PostgreSQL" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="42" height="42" alt="Docker" />
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" width="42" height="42" alt="Figma" />
 </div>
 
 ---
@@ -63,10 +84,10 @@
 ### 📊 Live Telemetry & Commit Radar
 
 <div align="center">
-  <img src="[https://github-readme-activity-graph.vercel.app/graph?username=AdiSatriaPermana&bg_color=0D1117&color=38BDF8&line=38BDF8&point=FACC15&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=AdiSatriaPermana&bg_color=0D1117&color=38BDF8&line=38BDF8&point=FACC15&area=true&hide_border=true)" width="100%" alt="Activity Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AdiSatriaPermana&bg_color=0D1117&color=38BDF8&line=38BDF8&point=FACC15&area=true&hide_border=true" width="100%" alt="Activity Graph" />
   <br/>
-  <img src="[https://github-readme-stats.vercel.app/api?username=AdiSatriaPermana&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117](https://github-readme-stats.vercel.app/api?username=AdiSatriaPermana&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117)" width="49%" alt="GitHub Stats" />
-  <img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=AdiSatriaPermana&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117](https://github-readme-stats.vercel.app/api/top-langs/?username=AdiSatriaPermana&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117)" width="49%" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=AdiSatriaPermana&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" width="49%" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AdiSatriaPermana&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" width="49%" alt="Top Languages" />
 </div>
 
 ---
@@ -74,5 +95,5 @@
 ### 👾 Pac-Man Contribution Eater
 
 <div align="center">
-  <img src="[https://raw.githubusercontent.com/AdiSatriaPermana/AdiSatriaPermana/output/pacman-contribution-graph-dark.svg](https://raw.githubusercontent.com/AdiSatriaPermana/AdiSatriaPermana/output/pacman-contribution-graph-dark.svg)" width="100%" alt="Pacman Animation" />
+  <img src="https://raw.githubusercontent.com/AdiSatriaPermana/AdiSatriaPermana/output/pacman-contribution-graph-dark.svg" width="100%" alt="Pacman Animation" />
 </div>
