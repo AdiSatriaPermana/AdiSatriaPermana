@@ -23,6 +23,7 @@
 {
   "name": "Adi Satria Permana",
   "location": "Bandung, Indonesia",
-  "role": "Informatics Engineering Student",
-  "focus": ["Frontend Architecture"]
+  "role": "Informatics Engineering Student & Web/Mobile Builder",
+  "focus": ["Frontend Architecture", "Cross-Platform Mobile", "Micro Web Utilities"],
+  "philosophy": "Ship fast, clean UI, zero-login friction for users."
 }
